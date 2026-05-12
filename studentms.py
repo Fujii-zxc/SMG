@@ -161,7 +161,7 @@ def open_home_win(username):
             entry_login_pass.delete(0, END)
             entry_login_uname.focus_set()
             
-    Button(home_win, text="Logout", bg="red", fg="white", width=12, 
+    Button(home_win, text="Logout", bg="yellow", fg="white", width=12, 
            command=logout).pack(pady=20)
     
     home_win.protocol("WM_DELETE_WINDOW", logout)
